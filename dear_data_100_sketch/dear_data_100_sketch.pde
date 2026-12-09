@@ -50,7 +50,7 @@ void draw() {
   circle(centreX, centreY, 100);
   fill(100);
   circle(centreX, centreY, 8);
-  // Stop here while the shapes are hidden.
+  // stop here while the shapes are hidden
   if (!showShapes) {
   return;
   }
